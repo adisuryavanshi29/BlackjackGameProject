@@ -31,7 +31,6 @@ function startGame() {
     sum = firstCard + secondCard
     renderGame()
 }
-}
 function renderGame() {
     cardsEl.textContent = "Cards: "
     for (let i = 0; i < cards.length; i++) {
