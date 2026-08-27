@@ -1,5 +1,5 @@
 let player = {
-    name: "Per",
+    name: "Aditya",
     chips: 200
 }
 let cards = []
@@ -24,11 +24,13 @@ function getRandomCard() {
 }
 function startGame() {
     isAlive = true
+    hasBlackJack = false
     let firstCard = getRandomCard()
     let secondCard = getRandomCard()
     cards = [firstCard, secondCard]
     sum = firstCard + secondCard
     renderGame()
+}
 }
 function renderGame() {
     cardsEl.textContent = "Cards: "
